@@ -1,6 +1,9 @@
 const searchBtn = document.getElementById('search-btn');
 const cityInput = document.getElementById('city-input');
 
+
+
+
 searchBtn.addEventListener('click', async() => {
     const city = cityInput.value.trim();
     if (!city) return alert('Please enter a city');
@@ -14,7 +17,7 @@ searchBtn.addEventListener('click', async() => {
         }
         //  console.log(data);
         //  // Update UI
-        document.getElementById('city-name').textContent = data.name;
+        document.getElementById('city-name').textContent = data.name, data.;
         document.getElementById('temperature').textContent = `${data.main.temp} °C`;
         document.getElementById('description').textContent = data.weather[0].description;
 
