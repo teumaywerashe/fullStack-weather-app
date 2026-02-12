@@ -4,27 +4,40 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Weather App</title>
+    <title>Modern Weather</title>
     <link rel="stylesheet" href="weather.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
 </head>
 
 <body>
-    <div class="weather-container">
-        <h1>Weather App</h1>
-        <div class="input-group">
-            <input type="text" id="city-input" placeholder="Enter city name">
-            <button id="search-btn">Get Weather</button>
+    <div class="weather-card">
+        <div class="search-box">
+            <input type="text" id="city-input" placeholder="Search city..." spellcheck="false">
+            <button id="search-btn">
+                <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 1024 1024" height="1.5em" width="1.5em" xmlns="http://www.w3.org/2000/svg"><path d="M909.6 854.5L641.4 585.9a384.03 384.03 0 0 0 82.7-233.9c0-212.1-172.3-384.4-384.4-384.4S0 139.9 0 352s172.3 384.4 384.4 384.4c88.9 0 170.7-30.3 234.8-81l269.1 267c9.2 9.1 24.2 9.1 33.5 0l27.7-27.4c9.3-9.2 9.3-24.2.1-33.5zM384.4 640c-159.1 0-288-128.9-288-288s128.9-288 288-288 288 128.9 288 288-128.9 288-288 288z"></path></svg>
+            </button>
         </div>
 
-        <div id="weather-result" class="weather-result">
-            <h2 id="city-name"></h2>
-            <img id="weather-icon" src="" alt="" />
-            <p id="temperature"></p>
-            <p id="description"></p>
+        <div id="weather-result" class="weather-info">
+            <h2 id="city-name" class="city">London</h2>
+            <img id="weather-icon" src="https://openweathermap.org/img/wn/10d@2x.png" alt="weather icon" class="icon" />
+            <h1 id="temperature" class="temp">20°C</h1>
+            <p id="description" class="desc">Light Rain</p>
+
+            <div class="details">
+                <div class="col">
+                    <p class="label">Humidity</p>
+                    <p id="humidity" class="value">60%</p>
+                </div>
+                <div class="col">
+                    <p class="label">Wind Speed</p>
+                    <p id="wind" class="value">15 km/h</p>
+                </div>
+            </div>
         </div>
     </div>
+
     <script src="https://cdnjs.cloudflare.com/ajax/libs/axios/0.21.1/axios.min.js"></script>
-    <script src="./weather.js"></script>
     <script src="weather.js"></script>
 </body>
 
